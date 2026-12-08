@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="50" viewBox="0 0 1200 50"><style>
+.f1{animation:fl 6s ease-in-out infinite}.f2{animation:fl 7s ease-in-out -2s infinite}.f3{animation:fl 5.5s ease-in-out -4s infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+</style>
+<path d="M60 25 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0 q12 -10 24 0 t24 0" fill="none" stroke="#f4a7bb" stroke-width="2"/>
+<path d="M1140 25 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0 q-12 -10 -24 0 t-24 0" fill="none" stroke="#f4a7bb" stroke-width="2"/>
+<g class="f1"><path transform="translate(560 16) scale(0.9)" fill="#f4a7bb" d="M0 6 C-6 -2 -14 3 -9 10 L0 18 L9 10 C14 3 6 -2 0 6Z"/></g>
+<g class="f2"><path transform="translate(600 12) scale(1.2)" fill="#e0789a" d="M0 6 C-6 -2 -14 3 -9 10 L0 18 L9 10 C14 3 6 -2 0 6Z"/></g>
+<g class="f3"><path transform="translate(640 16) scale(0.9)" fill="#f4a7bb" d="M0 6 C-6 -2 -14 3 -9 10 L0 18 L9 10 C14 3 6 -2 0 6Z"/></g>
+</svg>
