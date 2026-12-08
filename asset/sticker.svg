@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320"><style>
+.f1{animation:fl 6s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.tw{animation:tw 3s ease-in-out infinite}.tw2{animation:tw 3s ease-in-out -1.5s infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+</style>
+<circle cx="160" cy="160" r="140" fill="#fde4ec"/>
+<circle cx="160" cy="160" r="140" fill="none" stroke="#f4a7bb" stroke-width="3" stroke-dasharray="9 7"/>
+<g transform="translate(160 150)"><g class="f1">
+<rect x="-80" y="-48" width="160" height="104" rx="10" fill="#fff" stroke="#e0789a" stroke-width="3"/>
+<path d="M-80 -42 L0 18 L80 -42" fill="none" stroke="#e0789a" stroke-width="3" stroke-linejoin="round"/>
+<path transform="translate(0 2) scale(1.6)" fill="#e0789a" d="M0 6 C-6 -2 -14 3 -9 10 L0 18 L9 10 C14 3 6 -2 0 6Z"/>
+</g></g>
+<text x="160" y="262" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', 'Lucida Handwriting', cursive" font-size="30" fill="#e0789a">hi there</text>
+<path class="tw" d="M70 73 L72 78 L77 80 L72 82 L70 87 L68 82 L63 80 L68 78Z" fill="#e0789a"/>
+<path class="tw2" d="M255 88 L257 93 L262 95 L257 97 L255 102 L253 97 L248 95 L253 93Z" fill="#f4a7bb"/>
+<path class="tw" d="M250 228 L252 233 L257 235 L252 237 L250 242 L248 237 L243 235 L248 233Z" fill="#e0789a"/>
+</svg>
