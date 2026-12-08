@@ -24,7 +24,7 @@ ${\color{#E0789A}\text{things about me i guess :}}$
 
 ${\color{#F4A7BB}\text{• ⠀ i make every situation about me . giggles}}$
 
-${\color{#F4A7BB}\text{• ⠀ part time geologist, full time drama}}$
+${\color{#F4A7BB}\text{• ⠀ part time med student, full time drama}}$
 
 <br clear="left"/>
 
